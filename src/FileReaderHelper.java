@@ -19,4 +19,16 @@ public class FileReaderHelper {
         }
         return result;
     }
+
+    public static String readDayTwoFile() {
+        File myObj = new File("inputs/input1.txt");
+        String result = "";
+        try (Scanner myReader = new Scanner(myObj)) {
+            result = myReader.nextLine();
+        } catch (FileNotFoundException e) {
+            System.out.println("An error occurred.");
+            e.printStackTrace();
+        }
+        return result;
+    }
 }
