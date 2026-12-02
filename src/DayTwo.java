@@ -14,6 +14,7 @@ public class DayTwo {
     public static void prolongedRobotMovingPattern() {
         StringBuilder inputCode = new StringBuilder(FileReaderHelper.readDayTwoFile());
 
+        // get prolonged inputCode
         char lastSelectedChar = 'r';
         StringBuilder prolongedInputCode = new StringBuilder();
         for (int i = 0; i < inputCode.length(); i++) {
