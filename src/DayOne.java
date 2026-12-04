@@ -2,7 +2,7 @@ import java.util.*;
 
 public class DayOne {
     public static void threeMostRepeatedNumbers() {
-        List<String> inputList = FileReaderHelper.readDayOneFile();
+        List<String> inputList = FileReaderHelper.readMultipleLines("inputs/input0.txt");
         Set<String> inputSet = new HashSet<String>(inputList);
         List<String> uniqueInputList = new ArrayList<>(inputSet);
         int[] appearanceCounter = new int[uniqueInputList.size()];
@@ -33,7 +33,7 @@ public class DayOne {
     }
 
     public static void threeLeastRepeatedNumbers() {
-        List<String> inputList = FileReaderHelper.readDayOneFile();
+        List<String> inputList = FileReaderHelper.readMultipleLines("inputs/input0.txt");
         Set<String> inputSet = new HashSet<String>(inputList);
         List<String> uniqueInputList = new ArrayList<>(inputSet);
         int[] appearanceCounter = new int[uniqueInputList.size()];

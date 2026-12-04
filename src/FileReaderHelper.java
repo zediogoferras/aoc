@@ -5,8 +5,8 @@ import java.util.List;
 import java.util.Scanner;
 
 public class FileReaderHelper {
-    public static List<String> readDayOneFile() {
-        File myObj = new File("inputs/input0.txt");
+    public static List<String> readMultipleLines(String file_path) {
+        File myObj = new File(file_path);
         List<String> result = new ArrayList<>();
         try (Scanner myReader = new Scanner(myObj)) {
             while (myReader.hasNextLine()) {
@@ -20,8 +20,8 @@ public class FileReaderHelper {
         return result;
     }
 
-    public static String readDayTwoFile() {
-        File myObj = new File("inputs/input1.txt");
+    public static String readSingleLine(String file_path) {
+        File myObj = new File(file_path);
         String result = "";
         try (Scanner myReader = new Scanner(myObj)) {
             result = myReader.nextLine();

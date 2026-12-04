@@ -1,10 +1,8 @@
-import java.util.*;
-
 public class DayTwo {
     static final String PATTERN = "roygbv";
 
     public static void robotMovingPattern() {
-        String inputCode = FileReaderHelper.readDayTwoFile();
+        String inputCode = FileReaderHelper.readSingleLine("inputs/input1.txt");
 
         int n = getNumberOfSteps(inputCode.toString());
         System.out.println("Result is:");
@@ -12,7 +10,7 @@ public class DayTwo {
     }
 
     public static void prolongedRobotMovingPattern() {
-        StringBuilder inputCode = new StringBuilder(FileReaderHelper.readDayTwoFile());
+        StringBuilder inputCode = new StringBuilder(FileReaderHelper.readSingleLine("inputs/input1.txt"));
 
         // get prolonged inputCode
         char lastSelectedChar = 'r';
@@ -33,7 +31,7 @@ public class DayTwo {
         System.out.println(n);
     }
 
-    public static int getNumberOfSteps(String inputCode) {
+    private static int getNumberOfSteps(String inputCode) {
         // helper for both robotMovingPattern() and prolongedRobotMovingPattern() to avoid repeating too much code
 
         int n = 0;
@@ -59,7 +57,7 @@ public class DayTwo {
         return n;
     }
 
-    public static int getFurthestAwayCharIndex(char c, String s) {
+    private static int getFurthestAwayCharIndex(char c, String s) {
         // helper for prolongedRobotMovingPattern()
         // gets index furthest away (in PATTERN) char from c, contained in the String s
 

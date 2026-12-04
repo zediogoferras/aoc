@@ -1,6 +1,8 @@
 void main() {
     // DayOne.threeMostRepeatedNumbers();
     // DayOne.threeLeastRepeatedNumbers();
-    DayTwo.robotMovingPattern();
-    DayTwo.prolongedRobotMovingPattern();
+    // DayTwo.robotMovingPattern();
+    // DayTwo.prolongedRobotMovingPattern();
+    // DayThree.getNumberOfGridAlignedSquares();
+    DayThree.getNumberOfAllSquares();
 }
