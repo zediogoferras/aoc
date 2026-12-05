@@ -4,5 +4,8 @@ void main() {
     // DayTwo.robotMovingPattern();
     // DayTwo.prolongedRobotMovingPattern();
     // DayThree.getNumberOfGridAlignedSquares();
-    DayThree.getNumberOfAllSquares();
+    // DayThree.getNumberOfAllSquares();
+    DayFour.getMultipleBarCodeSequences();
+    DayFour.getBarCodeSequence();
+
 }
